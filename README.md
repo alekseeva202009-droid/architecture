@@ -25,7 +25,7 @@
 
 ## Задача 3
 ![alt text](/Screenshot%202026-12-08%20095047.png)
-![alt text]()
+
 
 https://www.falstad.com/s.py?s=NhR0pm электронная схема
 ![alt text](/Screenshot%202026-12-08%20095108.png)
